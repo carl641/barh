@@ -18,6 +18,8 @@ aluminum-vs-wood-docks-providence-ky.html
                                 article: aluminum vs. wood docks, aimed at Providence, KY
 shared-dock-planning-hoa-marina.html
                                 article: planning a shared dock, for HOAs and marinas
+replacing-aluminum-dock-what-to-keep.html
+                                article: what to keep when replacing an aluminum dock
 ohio-river-valley/              city pages nested under their area page:
   boat-dock-builders-{evansville-in,owensboro-ky,henderson-ky,vincennes-in}.html
 middle-tennessee-corridor/
