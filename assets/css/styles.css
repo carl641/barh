@@ -567,6 +567,9 @@ table.spec caption{text-align:left;font-size:15px;color:var(--meta);padding-bott
 .area-cards .go{font-family:var(--display);font-weight:600;font-size:19px;color:var(--blue);
                 border-bottom:2px solid var(--blue);align-self:start;margin-top:6px}
 .area-cards a:hover h3{color:var(--blue)}
+/* an odd last city card fills its row instead of leaving a gap beside it */
+#cities .area-cards a:last-child:nth-child(odd),
+#nearby .area-cards a:last-child:nth-child(odd){grid-column:1 / -1}
 @media (max-width:760px){.area-cards{grid-template-columns:1fr}}
 
 /* a link inside running copy, e.g. corridor pages pointing on to the lakes */

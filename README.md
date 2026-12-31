@@ -21,11 +21,11 @@ shared-dock-planning-hoa-marina.html
 replacing-aluminum-dock-what-to-keep.html
                                 article: what to keep when replacing an aluminum dock
 ohio-river-valley/              city pages nested under their area page:
-  boat-dock-builders-{evansville-in,owensboro-ky,henderson-ky,vincennes-in}.html
+  boat-dock-builders-{evansville-in,newburgh-in,owensboro-ky,henderson-ky,vincennes-in}.html
 middle-tennessee-corridor/
   boat-dock-builders-{nashville-tn,clarksville-tn,hopkinsville-ky,madisonville-ky}.html
 land-between-the-lakes/
-  boat-dock-builders-{murray-ky,paris-tn}.html
+  boat-dock-builders-{benton-gilbertsville-ky,cadiz-eddyville-ky,murray-ky,paris-tn}.html
 assets/css/styles.css           all styles (design tokens at the top)
 assets/js/main.js               mobile nav, nav dropdowns, standard features, build rotator, quote form, footer year
 assets/img/                     logo, favicon, photography
@@ -62,7 +62,7 @@ when another opens. The second caret makes the desktop row about 25px wider. Wit
 still fits at 901px (26px to spare), but on the fallback fonts it wraps there, so between 901px and
 1020px the nav's gaps tighten from 28px to 20px.
 
-`styles.css` and `main.js` are linked with a `?v=` stamp (`styles.css?v=20261110a`, `main.js?v=20261022b`). There is no build step
+`styles.css` and `main.js` are linked with a `?v=` stamp (`styles.css?v=20261231a`, `main.js?v=20261022b`). There is no build step
 to hash filenames, so browsers and CDNs will happily serve a cached stylesheet for days after a
 deploy — which looks exactly like a change that never shipped. **Bump the stamp in every page
 whenever you edit the CSS or JS**, or returning visitors keep the old layout.
